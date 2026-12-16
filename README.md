@@ -13,7 +13,7 @@ a music player + audio visualizer for windows, built with electron.
 ## features
 
 - **visualizer shapes** — bars, radial (+ kaleidoscope), oscilloscope wave, spectrogram falls, and a psychedelic swirl mode. each shape has its own sub-options.
-- **faithful OBS Waveform port** — the full spectrum analysis pipeline (window functions, FFT, slope, temporal smoothing, interpolation, gaussian filter) from the [waveform](https://github.com/phandasm/waveform) plugin, plus the original legacy engine.
+- **very nice waveform** — the full spectrum analysis pipeline (window functions, FFT, slope, temporal smoothing, interpolation, gaussian filter) from the [waveform](https://github.com/phandasm/waveform) plugin, plus the original legacy engine.
 - **playback** — playlists with drag & drop reorder, shuffle, repeat modes, crossfade, 10-band EQ with presets, normalization, playback speed.
 - **looks** — cover-art color themes, blurred cover ambiance background, glass UI with custom tint, trails, particles, reflections, mini mode.
 - **export** — record the visualizer to MP4 (quality/fps/resolution options).
@@ -26,9 +26,9 @@ a music player + audio visualizer for windows, built with electron.
 
 ### Windows :
 
-Installer version: [Mediyyu-Setup-1.4.1.exe](https://github.com/Darkyyyyy/Mediyyu/releases/download/v1.5.0/Mediyyu-Setup-1.5.0.exe)
+Installer version: [Mediyyu-Setup-1.5.1.exe](https://github.com/Darkyyyyy/Mediyyu/releases/download/v1.5.1/Mediyyu-Setup-1.5.1.exe)
 
-Portable version: [Mediyyu-1.4.1.exe](https://github.com/Darkyyyyy/Mediyyu/releases/download/v1.5.0/Mediyyu-1.5.0.exe)
+Portable version: [Mediyyu-1.5.1.exe](https://github.com/Darkyyyyy/Mediyyu/releases/download/v1.5.1/Mediyyu-1.5.1.exe)
 
 
 ### Linux :
